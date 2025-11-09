@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Great Indian stories</title>
+  <link rel="icon" href="https://i.pinimg.com/1200x/73/df/19/73df195dfc975796a9d6dae558611246.jpg" type="image/png">
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <style>
+    body {
+      margin: 0;
+      background: #0b0b2e;
+      font-family: sans-serif;
+      color: white;
+      overflow: hidden;
+    }
+    .book {
+      position: relative;
+      width: 80%;
+      height: 90vh;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: url('https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_91_1_1528x800/public/field_blog_entry_images/2024-05/universe_0.jpg?itok=u78ko65M') no-repeat center center;
+      background-size: cover;
+      border: 5px solid #fff;
+      border-radius: 10px;
+    }
+    .page {
+      position: relative;
+      width: 950px;
+      height: 600px;
+      padding: 40px;
+      box-sizing: border-box;
+      transition: transform 0.6s ease;
+      background-color: rgba(0, 0, 0, 0.7);
+      text-align: center;
+      display: block;
+    }
+    .page img {
+      width: 100%;
+      max-width: 300px;
+      height: auto;
+      margin: 0 auto 20px;
+      display: block;
+
+    }
+    .nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 2rem;
+      background: rgba(255,255,255,0.2);
+      padding: 10px;
+      cursor: pointer;
+      user-select: none;
+    }
+    .nav.left { left: 10px; }
+    .nav.right { right: 10px; }
+  </style>
+</head>
+<body>
+   <div class="book">
+  <div class="nav left" onclick="prevPage()">⬅</div>
+  <div class="nav right" onclick="nextPage()">➡</div>
+<nav>
+  <ul>
+  <div class="page" id="page">
+    <h2>🪷 MAHA VISHNU 🪷</h2>
+    <img src="https://i.pinimg.com/736x/38/76/ee/3876eef10827b4dbe4a3aea00cbc87db.jpg" alt="Matsya">
+    <p>The name Vishnu means "all-pervasive" or "present everywhere." Ancient scholars described him as being inside everything, entering all things, and being free from any limits or bondage.</p>
+  </div>
+</ul>
+</nav>
+</div> 
+</body>
+<script>
+  const pages = [
+    {
+      title: "🪷 MAHA VISHNU 🪷",
+      img: "https://i.pinimg.com/736x/38/76/ee/3876eef10827b4dbe4a3aea00cbc87db.jpg",
+      text:"The name Vishnu means 'all-pervasive' or 'present everywhere'. Ancient scholars described him as being inside everything, entering all things, and being free from any limits or bondage."
+    },
+    {
+      title: "🐚 The reason behind the Dashavataras 🐚",
+      img:"https://dont2qcigdrmt.cloudfront.net/ProductImages/Articles/Vishnu_Dashavatar_(Ten_Incarnations_of_Vishnu)-main1.jpg",
+      text: "In Hinduism, Vishnu is one of the main three gods along with Brahma the creator, and Shiva the destroyer. Vishnu is often seen as the most benevolent. His divine form is depicted in intricately carved idols known as Lord Vishnu idols.Lord Vishnu is believed to have taken on ten different forms, which are called the Ten Avatars of Lord Vishnu or the Dashavatara. Lord Vishnu is believed to incarnate as one of his avatars when the world is in chaos.All of Vishnu's Avatars share the same goal, achieved through different incarnations, each with its own legend. The divine mission was to restore Dharma and righteousness, protecting the world and virtuous beings from evil, demons, and Asuras.",
+    }
+    ];
+
+  let current = 0;
+  const page = document.getElementById("page");
+
+  function updatePage() {
+  const data = pages[current];
+  let html = `<div><h2>${data.title}</h2>`;
+  if (data.img) {
+    html += `<img src="${data.img}" alt="${data.title}">`;
+  }
+
+  if (data.img1 && Array.isArray(data.img1)) {
+    data.img1.forEach(url => {
+      html += `<img src="${url}" alt="${data.title}" style="margin-bottom:10px;">`;
+    });
+  }
+  if (Array.isArray(data.text)) {
+    data.text.forEach(paragraph => {
+      html += `<p style="font-size:1rem; line-height:1.6; margin-bottom:10px;">${paragraph}</p>`;
+    });
+  } else if (typeof data.text === "string") {
+    html += `<p style="font-size:1rem; line-height:1.6; margin-bottom:10px;">${data.text}</p>`;
+  }
+
+  html += `</div>`;
+  page.innerHTML = html;
+}
+
+  function nextPage() {
+    current = (current + 1) % pages.length;
+    updatePage();
+  }
+
+  function prevPage() {
+    current = (current - 1 + pages.length) % pages.length;
+    updatePage();
+  }
+  updatePage();
+</script>
+</html>

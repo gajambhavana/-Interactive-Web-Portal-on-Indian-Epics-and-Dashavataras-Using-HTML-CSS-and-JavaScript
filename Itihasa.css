@@ -1,0 +1,62 @@
+.title{
+    background: linear-gradient(to bottom, #0452ef, #3e4ab6);
+    padding: 10px;
+    font-family: 'Georgia', serif;
+    position: relative;
+    height: 50vh;
+}
+.text-image {
+    display: flex;
+    align-items: center;
+  position: relative;
+  margin-top: 2px;
+}
+.text-image:nth-child(1) {
+  left: 50px;
+  position: relative;
+}
+.text-image:nth-child(2) {
+  left: 450px;
+  position: relative;
+}
+.text-image:nth-child(3) {
+  left: 950px;
+  position: relative;
+}
+.text {
+  font-size: 50px;
+  font-weight: bold;
+  color: #e4c40a;
+  margin: 0;
+  margin-right:40px;
+  margin-bottom: 2px;
+
+}
+.text-image img {
+  width: 100px;
+  height: auto;
+  display: inline-flex;
+  margin-bottom: 0px;
+}
+.itihasa {
+  font-size: 58px;
+  color: #e4c40a;
+  font-family: 'Brush Script MT', cursive;
+  text-align: center;
+  margin-top: 0px;
+}
+.position-relative {
+  position: relative;
+  width: 100%;
+  max-width: 100vw;
+}
+.full-width-image {
+  width: 100vw;       
+  height: auto;       
+  display: block;    
+  margin: 0;          
+  padding: 0;       
+}
+
+
+

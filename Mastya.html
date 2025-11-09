@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Great Indian stories</title>
+  <link rel="icon" href="https://i.pinimg.com/1200x/73/df/19/73df195dfc975796a9d6dae558611246.jpg" type="image/png">
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <style>
+    body {
+      margin: 0;
+      background: #0b0b2e;
+      font-family: sans-serif;
+      color: white;
+      overflow: hidden;
+    }
+    .book {
+      position: relative;
+      width: 80%;
+      height: 90vh;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: url('https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_91_1_1528x800/public/field_blog_entry_images/2024-05/universe_0.jpg?itok=u78ko65M') no-repeat center center;
+      background-size: cover;
+      border: 5px solid #fff;
+      border-radius: 10px;
+    }
+    .page {
+      position: relative;
+      width: 950px;
+      height: 600px;
+      padding: 40px;
+      box-sizing: border-box;
+      transition: transform 0.6s ease;
+      background-color: rgba(0, 0, 0, 0.7);
+      text-align: center;
+      display: block;
+    }
+    .page img {
+      width: 100%;
+      max-width: 300px;
+      height: auto;
+      margin: 0 auto 20px;
+      display: block;
+
+    }
+    .nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 2rem;
+      background: rgba(255,255,255,0.2);
+      padding: 10px;
+      cursor: pointer;
+      user-select: none;
+    }
+    .nav.left { left: 10px; }
+    .nav.right { right: 10px; }
+  </style>
+</head>
+<body>
+
+<div class="book">
+  <div class="nav left" onclick="prevPage()">⬅</div>
+  <div class="nav right" onclick="nextPage()">➡</div>
+<nav>
+  <ul>
+  <div class="page" id="page">
+    <h2>🐟 Matsya Avatar 🐟</h2>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Matsya_avatar.jpg/250px-Matsya_avatar.jpg" alt="Matsya">
+    <p>Vishnu took the form of a fish to save the Vedas and rescue Manu from the great flood.</p>
+  </div>
+</ul>
+</nav>
+</div>
+</body>
+
+
+<script>
+  const pages = [
+    {
+      title: "🐟 Matsya Avatar 🦈",
+      img: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Matsya_avatar.jpg/250px-Matsya_avatar.jpg",
+      text: "Vishnu took the form of a fish to save the Vedas and rescue Manu from the great flood.",
+    },
+    {
+      title: "🌊 The Story of Matsya Avatar – Vishnu’s First Incarnation",
+      img: "https://i.pinimg.com/736x/33/38/9a/33389ace24f318aaba8046c1844f84cf.jpg",
+      text: "Long ago, when people became greedy and immoral, the gods decided to cleanse the world with a great flood. At the same time, Lord Brahma, the creator, was working hard using the wisdom of the Vedas. But while he rested, a demon named Hayagriva (with a horse’s head) emerged from his nose and stole the sacred Vedas.To restore balance and recover the stolen knowledge, Lord vishnu took the form of a small fish-this was the Mastsy Avatar",
+    },
+    {
+      title: "Meeting of king Manu 🫅🏻",
+      img: "https://storage.googleapis.com/talkastro.appspot.com/1/2022/04/blog-17-300x254.jpg",
+      text: "King Manu, a wise and kind ruler,was engaged in his spiritual practices near the ocean. As he took some water in his hands, he noticed a tiny fish swimming in them. The fish begged him for protection. Moved by compassion, Manu placed the fish in a small pot. But the fish kept growing—outgrowing the small pot, then a pond, then even a river! Eventually, Manu released it into the ocean, where the fish revealed itself as Lord Vishnu. Vishnu warned Manu about the coming flood and asking him to prepare an ark(boat) to save life on Earth."
+    },
+    {
+      title: "🚣🏻 The Great Flood and Rescue 🚣🏻",
+      img : "https://musingsofawhimsicalsoul.wordpress.com/wp-content/uploads/2020/06/1.jpg?w=1200",  
+      text: ["Lord Matsya told manu to collect seeds, animals, and the seven great sages on the ark(boat) when the flood came, Mastya appeared and guided the ark(boat) safely by tying it to his horn with the serpent vasuki.",
+             " During the journey, Matsya defeated Hayagriva and returned the vedas to Brahma.He also shared deep wisdom with Manu, who later used it to rebuild the world. These teaching became the Manusmriti-rules for living a moral life."
+              ],
+      img1:"https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.deviantart.com%2Fakshaylasunkute%2Fart%2FMatsya-Avatar-1101615876&psig=AOvVaw3LatePfRWcwMISmK7NoHLY&ust=1762691070417000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCMiQxZnG4pADFQAAAAAdAAAAABAe"
+      },
+    {
+      title:"Symbolic Meaning",
+      img:"https://bharathgyanblog.wordpress.com/wp-content/uploads/2017/03/516.jpg",
+       text: [
+      "The fish: It represents the start of life and the growth of spiritual energy (like kundalini).",
+      "The flood: It symbolizes Maya — worldly illusion that distracts us.",
+      "The boat: It is our consciousness, protected by divine knowledge.",
+      "The seven sages: They represent the seven chakras (energy centers in the body).",
+      "Mount Hemavan: It stands for our highest wisdom, located in the head."
+    ]
+    },
+    {
+    title: "Conclusion",
+    img: "https://preview.redd.it/vaivasvata-manu-worships-shree-matsya-v0-n2bpu829sm6a1.png?auto=webp&s=33c8a6c610c73f07c9936cefa8322a0be53e22ca",
+    text: "The Matsya Avatar teaches us about evolution, spiritual awakening, and the power of knowledge. It shows how divine wisdom can guide us through chaos and help rebuild a better world."
+    }
+
+  ];
+
+  let current = 0;
+  const page = document.getElementById("page");
+
+  function updatePage() {
+  const data = pages[current];
+  let html = `<div><h2>${data.title}</h2>`;
+
+  if (data.img) {
+    html += `<img src="${data.img}" alt="${data.title}">`;
+  }
+
+  if (data.img1 && Array.isArray(data.img1)) {
+    data.img1.forEach(url => {
+      html += `<img src="${url}" alt="${data.title}" style="margin-bottom:10px;">`;
+    });
+  }
+  if (Array.isArray(data.text)) {
+    data.text.forEach(paragraph => {
+      html += `<p style="font-size:1rem; line-height:1.6; margin-bottom:10px;">${paragraph}</p>`;
+    });
+  } else if (typeof data.text === "string") {
+    html += `<p style="font-size:1rem; line-height:1.6; margin-bottom:10px;">${data.text}</p>`;
+  }
+
+  html += `</div>`;
+  page.innerHTML = html;
+}
+
+  function nextPage() {
+    current = (current + 1) % pages.length;
+    updatePage();
+  }
+
+  function prevPage() {
+    current = (current - 1 + pages.length) % pages.length;
+    updatePage();
+  }
+  updatePage();
+</script>
+</html>
